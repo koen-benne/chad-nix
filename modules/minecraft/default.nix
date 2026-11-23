@@ -11,6 +11,7 @@
 in {
   imports = [
     inputs.nix-minecraft.nixosModules.minecraft-servers
+    inputs.playit-nixos-module.nixosModules.default
   ];
 
   options.my.mc-servers = {
@@ -18,8 +19,16 @@ in {
   };
 
   config = mkIf cfg.enable {
+    sops.secrets.playit_secret = {
+      owner = "root";
+      mode = "0400";
+    };
 
-    # Required for simple voice chat mod
+    services.playit = {
+      enable = true;
+      secretPath = config.sops.secrets.playit_secret.path;
+    };
+
     networking.firewall.allowedUDPPorts = [24454]; # SimpleVoiceChat
     networking.firewall.allowedTCPPorts = [25566]; # Chunksmith
 

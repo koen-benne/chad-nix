@@ -54,6 +54,9 @@
     nix-hytale-server.url = "github:OsiPog/nix-hytale-server";
     nix-hytale-server.inputs.nixpkgs.follows = "nixpkgs";
 
+    playit-nixos-module.url = "github:pedorich-n/playit-nixos-module";
+    playit-nixos-module.inputs.nixpkgs.follows = "unstable";
+
     # Arr
     nixarr.url = "github:rasmus-kirk/nixarr";
 
