@@ -42,8 +42,6 @@
     unstable._1password-cli
     unstable.hunk
 
-    unstable.devenv
-
     iotop
     hdparm
   ];
@@ -59,5 +57,6 @@
     tmux.enable = true;
     zellij.enable = true;
     nix-helper.enable = true;
+    devenv.enable = true;
   };
 }
