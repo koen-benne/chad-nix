@@ -35,6 +35,26 @@ in {
       '';
       # Disable fish greeting by default (can be overridden by other modules)
       functions.fish_greeting = lib.mkDefault "";
+      functions.wt = ''
+        if not git rev-parse --git-dir >/dev/null 2>&1
+          echo "wt: not in a Git repository" >&2
+          return 1
+        end
+
+        set -l entries (git worktree list --porcelain -z | string split0)
+        set -l selected (begin
+          set -l wt_path
+          for entry in $entries
+            if string match -rq '(?s)^worktree (?<wt_path>.*)$' -- "$entry"
+              printf '%s\0' "$wt_path"
+            end
+          end
+        end | fzf --read0 --print0 --no-multi | string split0)
+
+        if set -q selected[1]
+          cd -- "$selected[1]"
+        end
+      '';
       shellAliases = {
         nixos-update = "nix flake update ${current}";
         ls = "eza --color=always --git --icons=always";
