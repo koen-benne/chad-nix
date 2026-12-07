@@ -587,6 +587,20 @@ in {
               isEssential = false;
               position = 403;
             };
+            "StayOkay Jobs" = {
+              id = "2c41f43a-e9bb-42ee-bed3-39017c1f2827";
+              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              url = "https://cms.stayokay.com/admin/jobs";
+              isEssential = false;
+              position = 404;
+            };
+            "StayOkay Staging Jobs" = {
+              id = "5a6d58df-9705-4169-8d36-0f88205c3410";
+              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              url = "https://staging.stayokay.com/admin/jobs";
+              isEssential = false;
+              position = 405;
+            };
 
             # Zadkine workspace pins
             "Zadkine Portal" = {
