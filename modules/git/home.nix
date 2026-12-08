@@ -31,6 +31,7 @@ in {
       enable = true;
       ignores = [
         ".*.sw?"
+        ".devenv/"
         ".direnv/"
         ".envrc"
         ".stignore"
