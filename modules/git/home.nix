@@ -31,10 +31,21 @@ in {
       enable = true;
       ignores = [
         ".*.sw?"
-        ".devenv/"
-        ".direnv/"
-        ".envrc"
         ".stignore"
+      ];
+      includes = [
+        {
+          condition = "gitdir:~/work/";
+          # Git uses only one excludesFile, so include the global patterns here too.
+          contents.core.excludesFile = let
+            patterns = config.programs.git.ignores ++ [
+              ".devenv/"
+              "devenv.lock"
+              ".direnv/"
+              ".envrc"
+            ];
+          in "${pkgs.writeText "git-work-ignore" (lib.concatLines patterns)}";
+        }
       ];
       settings = {
         user = {
