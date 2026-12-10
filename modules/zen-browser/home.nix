@@ -182,7 +182,6 @@ in {
           spacesForce = true;
           spaces = {
             "Other" = {
-              id = "c1a8f9e2-4b3d-4c8e-9f2a-1d3e5b7a9c4f";
               icon = "📌";
               position = 1000;
               theme = {
@@ -221,7 +220,6 @@ in {
               };
             };
             "StayOkay" = {
-              id = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f";
               icon = "🏨";
               position = 3000;
               theme = {
@@ -273,7 +271,6 @@ in {
               };
             };
             "Zadkine" = {
-              id = "f4d1e2c5-7e6g-5f1h-0g5d-4g6h8e0f2c7g";
               icon = "🎓";
               position = 4000;
               theme = {
@@ -325,7 +322,6 @@ in {
               };
             };
             "TCR" = {
-              id = "71db8092-6cdc-4870-b9cc-e83575c14aa0";
               icon = "🏫";
               position = 5000;
               theme = {
@@ -369,13 +365,11 @@ in {
           pins = {
             # Essential pins (appear in all workspaces)
             "Outlook" = {
-              id = "a1b2c3d4-e5f6-47a8-b9c0-d1e2f3a4b5c6";
               url = "https://outlook.office365.com";
               isEssential = true;
               position = 100;
             };
             "iO Digital" = {
-              id = "95b6b154-365f-4c5f-9e60-1c11bc922124";
               url = "https://iodigital.awsapps.com";
               isEssential = true;
               position = 101;
@@ -383,8 +377,7 @@ in {
 
             # Other workspace pins
             # "GitHub" = {
-            #   id = "48e8a119-5a14-4826-9545-91c8e8dd3bf6";
-            #   workspace = "c1a8f9e2-4b3d-4c8e-9f2a-1d3e5b7a9c4f"; # Other space
+            #   workspace = config.programs.zen-browser.profiles.default.spaces.Other.id; # Other space
             #   url = "https://github.com";
             #   isEssential = false;
             #   position = 200;
@@ -392,15 +385,13 @@ in {
 
             # StayOkay workspace pins
             "StayOkay Website" = {
-              id = "d3e4f5a6-b7c8-49d0-e1f2-a3b4c5d6e7f8";
-              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              workspace = config.programs.zen-browser.profiles.default.spaces.StayOkay.id; # StayOkay space
               url = "https://www.stayokay.com";
               isEssential = false;
               position = 400;
             };
             "StayOkay CMS" = {
-              id = "e4f5a6b7-c8d9-40e1-f2a3-b4c5d6e7f8a9";
-              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              workspace = config.programs.zen-browser.profiles.default.spaces.StayOkay.id; # StayOkay space
               url = "https://cm.stayokay.com/admin";
               isEssential = false;
               position = 401;
@@ -408,29 +399,25 @@ in {
 
             # TCR workspace pins
             "TCR Website" = {
-              id = "c5493be7-2855-4a74-bfb8-829f7d31c666";
-              workspace = "71db8092-6cdc-4870-b9cc-e83575c14aa0"; # TCR space
+              workspace = config.programs.zen-browser.profiles.default.spaces.TCR.id; # TCR space
               url = "https://www.techniekcollegerotterdam.nl";
               isEssential = false;
               position = 600;
             };
             "TCR CMS" = {
-              id = "e46de996-99c6-45f2-8909-07ba4708e2f2";
-              workspace = "71db8092-6cdc-4870-b9cc-e83575c14aa0"; # TCR space
+              workspace = config.programs.zen-browser.profiles.default.spaces.TCR.id; # TCR space
               url = "https://cms.techniekcollegerotterdam.nl/admin";
               isEssential = false;
               position = 601;
             };
             "TCR Acceptance" = {
-              id = "cca6ea34-ff55-479f-a572-92964b53459c";
-              workspace = "71db8092-6cdc-4870-b9cc-e83575c14aa0"; # TCR space
+              workspace = config.programs.zen-browser.profiles.default.spaces.TCR.id; # TCR space
               url = "https://acc.techniekcollegerotterdam.nl/";
               isEssential = false;
               position = 602;
             };
             "TCR Acceptance CMS" = {
-              id = "66b2c95f-666e-4b29-8b9d-012724afb87d";
-              workspace = "71db8092-6cdc-4870-b9cc-e83575c14aa0"; # TCR space
+              workspace = config.programs.zen-browser.profiles.default.spaces.TCR.id; # TCR space
               url = "https://acc-cms.techniekcollegerotterdam.nl/admin";
               isEssential = false;
               position = 603;
@@ -438,29 +425,25 @@ in {
 
             # StayOkay staging workspace pins
             "StayOkay Staging" = {
-              id = "cbc00f4b-85be-4c65-9041-31d7d765ec81";
-              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              workspace = config.programs.zen-browser.profiles.default.spaces.StayOkay.id; # StayOkay space
               url = "https://staging.stayokay.com";
               isEssential = false;
               position = 402;
             };
             "StayOkay Staging CMS" = {
-              id = "ef0fadf2-fbac-43bd-8020-c7de67caa649";
-              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              workspace = config.programs.zen-browser.profiles.default.spaces.StayOkay.id; # StayOkay space
               url = "https://staging.stayokay.com/admin";
               isEssential = false;
               position = 403;
             };
             "StayOkay Jobs" = {
-              id = "2c41f43a-e9bb-42ee-bed3-39017c1f2827";
-              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              workspace = config.programs.zen-browser.profiles.default.spaces.StayOkay.id; # StayOkay space
               url = "https://cms.stayokay.com/admin/jobs";
               isEssential = false;
               position = 404;
             };
             "StayOkay Staging Jobs" = {
-              id = "5a6d58df-9705-4169-8d36-0f88205c3410";
-              workspace = "e3c0f1d4-6d5f-4e0g-9f4c-3f5g7d9e1b6f"; # StayOkay space
+              workspace = config.programs.zen-browser.profiles.default.spaces.StayOkay.id; # StayOkay space
               url = "https://staging.stayokay.com/admin/jobs";
               isEssential = false;
               position = 405;
@@ -468,15 +451,13 @@ in {
 
             # Zadkine workspace pins
             "Zadkine Portal" = {
-              id = "f5a6b7c8-d9e0-41f2-a3b4-c5d6e7f8a9b0";
-              workspace = "f4d1e2c5-7e6g-5f1h-0g5d-4g6h8e0f2c7g"; # Zadkine space
+              workspace = config.programs.zen-browser.profiles.default.spaces.Zadkine.id; # Zadkine space
               url = "https://www.zadkine.nl";
               isEssential = false;
               position = 500;
             };
             "Zadkine Student" = {
-              id = "a6b7c8d9-e0f1-42a3-b4c5-d6e7f8a9b0c1";
-              workspace = "f4d1e2c5-7e6g-5f1h-0g5d-4g6h8e0f2c7g"; # Zadkine space
+              workspace = config.programs.zen-browser.profiles.default.spaces.Zadkine.id; # Zadkine space
               url = "https://example.com/zadkine-student";
               isEssential = false;
               position = 501;
