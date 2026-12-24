@@ -25,8 +25,7 @@ in {
     })
     (mkIf cfg.enable {
       programs.niri.enable = true;
-      # Use niri-unstable from main niri-flake branch for binary cache support
-      programs.niri.package = inputs.niri-pkgs.packages.${pkgs.stdenv.hostPlatform.system}.niri-unstable;
+      programs.niri.package = inputs.niri.packages.${pkgs.stdenv.hostPlatform.system}.niri-unstable;
     })
   ];
 }
