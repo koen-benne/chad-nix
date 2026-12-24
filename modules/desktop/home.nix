@@ -35,7 +35,6 @@ in {
       alsa-scarlett-gui
 
       unstable.vesktop
-      ripasso-cursive
       spotify-player
 
       # other
