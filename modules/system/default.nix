@@ -41,7 +41,7 @@
     dates = "weekly";
     options = "--delete-older-than 30d";
   };
-  services.dbus.packages = [pkgs.gcr];
+  services.dbus.packages = [pkgs.gcr_4];
   services.pcscd.enable = true;
   programs.gnupg.agent = {
     enable = true;
