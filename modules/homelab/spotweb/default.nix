@@ -17,7 +17,7 @@
   databaseUser = "spotweb";
   port = 8090;
 
-  php = pkgs.php82.withExtensions ({enabled, all}:
+  php = pkgs.php85.withExtensions ({enabled, all}:
     enabled
     ++ [
       all.curl
