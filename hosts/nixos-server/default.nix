@@ -106,7 +106,6 @@
     nextcloud = {
       enable = true;
       subdomain = "cloud"; # Optional, this is the default
-      adminPassword = "PWD";
       dataDir = "/export/1tb/NextCloud/data"; # Optional, this is the default
     };
     collabora = {

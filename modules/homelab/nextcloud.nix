@@ -17,12 +17,6 @@ in {
       description = "Subdomain for Nextcloud";
     };
 
-    adminPassword = mkOption {
-      type = types.str;
-      default = "PWD";
-      description = "Admin password for Nextcloud";
-    };
-
     dataDir = mkOption {
       type = types.path;
       default = "/export/1tb/NextCloud/data";
@@ -37,9 +31,6 @@ in {
   };
 
   config = mkIf (homelabCfg.enable && cfg.enable) {
-    # Create admin password file
-    environment.etc."nextcloud-admin-pass".text = cfg.adminPassword;
-
     # Enable and configure Nextcloud
     services.nextcloud = {
       enable = true;
@@ -63,12 +54,10 @@ in {
         "opcache.revalidate_freq" = "1";
       };
 
-      # Configure admin credentials
+      # Configure database
       config = {
         dbtype = "pgsql";
         dbuser = "nextcloud";
-        adminuser = "admin";
-        adminpassFile = "/etc/nextcloud-admin-pass";
       };
 
       # Enable additional apps
