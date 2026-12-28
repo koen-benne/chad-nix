@@ -15,11 +15,13 @@ in {
     services.avahi = {
       enable = true;
       nssmdns4 = true;
-      ipv4 = true;
-      publish = {
-        enable = true;
-        addresses = true;
-        workstation = true;
+      settings = {
+        server.use-ipv4 = true;
+        publish = {
+          disable-publishing = lib.mkDefault false;
+          publish-addresses = true;
+          publish-workstation = true;
+        };
       };
     };
   };
