@@ -12,6 +12,7 @@
   pkg-config,
   curl,
   openssl,
+  sqlite,
   writableTmpDirAsHomeHook,
   versionCheckHook,
   nix-update-script,
@@ -48,6 +49,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   buildInputs = [
     curl
     openssl
+    sqlite
   ];
 
   nativeCheckInputs = [
