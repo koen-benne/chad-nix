@@ -54,7 +54,6 @@
     zsh.enable = true;
     fish.enable = true;
     tmux.enable = true;
-    zellij.enable = true;
     nix-helper.enable = true;
     devenv.enable = true;
   };

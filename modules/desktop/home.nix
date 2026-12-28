@@ -59,5 +59,7 @@ in {
         "x-scheme-handler/teams" = "teams-for-linux.desktop";
       };
     };
+
+    my.zellij.enable = true;
   };
 }
