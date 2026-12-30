@@ -23,7 +23,7 @@ in {
         # Change Java runtimes available to Prism Launcher
         jdks = [
           graalvmPackages.graalvm-ce
-          zulu8
+          (zulu8.override { gtkSupport = false; })
           zulu17
           zulu
         ];
