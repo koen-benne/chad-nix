@@ -78,6 +78,7 @@
   # Stuff specific to only this machine
   my.gaming.enable = true;
   my.gaming.enableSunshine = true;
+  hm.my.music.enable = true;
   my.virtualisation.enable = true;
   my.openssl.enable = true;
   # my.bluetooth.enable = true;
