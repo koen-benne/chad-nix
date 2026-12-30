@@ -9,6 +9,7 @@ final: prev: {
 
   # pkgs
   custom-scripts = final.callPackage ../pkgs/scripts {};
+  arturia-software-center-installer = final.callPackage ../pkgs/arturia-software-center-installer {};
   gpu-screen-recorder-ui = final.callPackage ../pkgs/gpu-screen-recorder-ui {
     gpu-screen-recorder = final.unstable.gpu-screen-recorder;
   };
