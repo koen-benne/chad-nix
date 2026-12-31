@@ -21,7 +21,7 @@ in {
 
   config = mkIf cfg.enable {
     home.packages = [
-      pkgs.bitwig-studio
+      pkgs.unstable.bitwig-studio
       pkgs.yabridge
       pkgs.yabridgectl
       pkgs.winetricks
